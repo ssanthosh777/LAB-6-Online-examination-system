@@ -1,6 +1,6 @@
 # LAB-6-Online-examination-system
-## NAME   :karthick v
-## REG NO :212223040086
+## NAME: SANTHOSH S
+## REG NO: 212224100052
 ### AIM:
 To develop the Exam Registration System using Star UML tools.
 ### PROBLEM STATEMENT
